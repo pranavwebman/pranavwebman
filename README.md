@@ -146,8 +146,11 @@ A regional information website focused on the Pathanapuram area. Built with mode
 
 ## GitHub Activity
 
-<!-- Replace with your preferred stats widget if desired -->
-[![Pranav's GitHub stats](https://github-readme-stats.vercel.app/api?username=pranavwebman&show_icons=true&theme=dark)](https://github.com/pranavwebman/github-readme-stats)
+![Pranav's GitHub stats](https://github-readme-stats.vercel.app/api?username=pranavwebman&show_icons=true&theme=dark)
+
+![Pranav's GitHub streak](https://github-readme-streak-stats.herokuapp.com/?user=pranavwebman&theme=dark)
+
+![Pranav's contribution graph](https://ghchart.rshah.org/pranavwebman)
 
 ---
 
@@ -155,7 +158,6 @@ A regional information website focused on the Pathanapuram area. Built with mode
 
 - **GitHub:** [pranavwebman](https://github.com/pranavwebman)
 - **Portfolio:** [pranavdev.rf.gd](https://pranavdev.rf.gd)
-
 
 ---
 
