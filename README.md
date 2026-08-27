@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Pranav 👋
 
-<!--
-**pranavwebman/pranavwebman** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a student developer from Kerala, India.
 
-Here are some ideas to get you started:
+I build software, web applications, AI projects, and embedded systems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently exploring:
+- Python
+- Web Development
+- AI & LLMs
+- ESP32 & Embedded Systems
+- Linux
+- Cybersecurity
