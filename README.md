@@ -144,16 +144,13 @@ A regional information website focused on the Pathanapuram area. Built with mode
 
 ---
 
-## GitHub Activity
+<p align="center"> <img src="https://github-readme-stats.vercel.app/api?username=pranavwebman&show_icons=true&hide_border=true&rank_icon=github&include_all_commits=true&count_private=true&theme=github_dark" height="180" alt="Pranav's GitHub statistics" /> <img src="https://streak-stats.demolab.com/?user=pranavwebman&theme=github-dark-blue&hide_border=true" height="180" alt="Pranav's GitHub contribution streak" /> </p>
 
-![Pranav's GitHub stats](https://github-readme-stats.vercel.app/api?username=pranavwebman&show_icons=true&theme=dark)
+<p align="center"> <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=pranavwebman&layout=compact&hide_border=true&langs_count=8&theme=github_dark" height="180" alt="Pranav's most used programming languages" /> </p>
 
-![Pranav's GitHub streak](https://github-readme-streak-stats.herokuapp.com/?user=pranavwebman&theme=dark)
+#Contribution Activity
 
-![Pranav's contribution graph](https://ghchart.rshah.org/pranavwebman)
-
----
-
+<p align="center"> <img src="https://raw.githubusercontent.com/pranavwebman/pranavwebman/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake animation" /> </p>
 ## Connect
 
 - **GitHub:** [pranavwebman](https://github.com/pranavwebman)
